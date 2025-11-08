@@ -1,0 +1,22 @@
+Run these steps:
+
+# Server
+cd server
+npm install
+# copy .env.example -> .env and set MONGO_URI (or use local MongoDB)
+# Example .env:
+# PORT=5000
+# MONGO_URI=mongodb://127.0.0.1:27017/skillswap
+# JWT_SECRET=devsecret
+# FRONTEND_URL=http://localhost:5173
+
+npm run dev
+
+# Client
+cd ../client
+npm install
+# create .env file if you want:
+# VITE_API_URL=http://localhost:5000/api
+# VITE_SOCKET_URL=http://localhost:5000
+npm run dev
+
